@@ -1,6 +1,16 @@
 {
   "wallpapers": [
     {
+      "name": "Blue Morning",
+      "file": "main/blue-morning.png",
+      "thumb": "cache/blue-morning.webp",
+      "device": "mobile",
+      "category": "Minimal",
+      "colors": [],
+      "mood": "",
+      "description": ""
+    },
+    {
       "name": "Wallx V5 Unliked",
       "file": "main/wallx-v5-unliked.png",
       "thumb": "cache/wallx-v5-unliked.webp",
