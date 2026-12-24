@@ -1,6 +1,16 @@
 {
   "wallpapers": [
     {
+      "name": "File 000000001Cc0920A8C74309F8289872B",
+      "file": "main/file-000000001cc0920a8c74309f8289872b.png",
+      "thumb": "cache/file-000000001cc0920a8c74309f8289872b.webp",
+      "device": "mobile",
+      "category": "Minimal",
+      "colors": [],
+      "mood": "",
+      "description": ""
+    },
+    {
       "name": "File 00000000Be14920Aa699F6B9B18912F5",
       "file": "main/file-00000000be14920aa699f6b9b18912f5.png",
       "thumb": "cache/file-00000000be14920aa699f6b9b18912f5.webp",
